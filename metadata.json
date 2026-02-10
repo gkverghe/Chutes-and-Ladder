@@ -1,0 +1,5 @@
+{
+  "name": "Chutes & Ladders Adventure",
+  "description": "A fully functional, multiplayer Chutes and Ladders game featuring smooth animations, a dynamic game board, and a competitive race to square 100.",
+  "requestFramePermissions": []
+}
